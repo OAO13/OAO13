@@ -41,7 +41,3 @@ CompTIA Network+ ()
 - COMPTIA Network+
 - CYSA+
 - MS-300
-
-## Projects
-- Daily Service Desk Simulation with ServiceDesk Simulator
-- Currently completing Try Hack Me SOC Level 1 Learning Path
