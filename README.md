@@ -33,11 +33,11 @@ CompTIA Network+ ()
  
 - CYSA+ (IN PROGRESS)
 
-- MS-300 (IN PROGRESS)
+- SC-300 (IN PROGRESS)
 </div>
 
 ## Study Material
 </div>
 - COMPTIA Network+
 - CYSA+
-- MS-300
+- SC-300
