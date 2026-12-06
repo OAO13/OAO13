@@ -13,10 +13,10 @@ Here are a few skills I've picked up on this journey. From subjects I've already
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SQL                                           |In progess|
-| Linux                                         |In progess|
-| Python                                        |In progess|
-| Active Directory                              |In progess|
+| SQL                                           |In progress|
+| Linux                                         |In progress|
+| Python                                        |In progress|
+| Microsoft Entra                               |In progress|
 
 
 ## Certifications
