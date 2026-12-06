@@ -20,7 +20,6 @@ Here are a few skills I've picked up on this journey. From subjects I've already
 
 
 ## Certifications
-<div>
 - CompTIA Security+ (SY0-701)
   - Issued by CompTIA
   - Date: 12/22
@@ -33,10 +32,9 @@ Here are a few skills I've picked up on this journey. From subjects I've already
 - CYSA+ (IN PROGRESS)
 
 - SC-300 (IN PROGRESS)
-</div>
 
 ## Study Material
-</div>
+
 - COMPTIA Network+
 - CYSA+
 - SC-300
